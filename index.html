@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Safe Workspaces | CREW Certification | Corporate Wellness Excellence</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/56ddd9_33b6f28e550c4d47b5769babe26a08d2~mv2.png">
+    <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/56ddd9_33b6f28e550c4d47b5769babe26a08d2~mv2.png">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="My Safe Workspaces | CREW Certification">
+    <meta property="og:description" content="Building Resilient Workplaces Where Every Employee Thrives. CREW certification empowers managers with evidence-based training and AI-powered tools.">
+    <meta property="og:image" content="https://static.wixstatic.com/media/56ddd9_b4728cf60a0b4aa19ab28bb2a336958e~mv2.png">
+    <meta property="og:url" content="https://www.mysafespaces.org/corporate">
+    <meta property="og:type" content="website">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Corporate Primary Colors */
+            --corporate-blue: #4A6FA5;
+            --corporate-blue-dark: #3a5a8a;
+            --professional-green: #7BB68A;
+            --professional-green-light: #9dc78a;
+            --trust-navy: #2D4A6B;
+            --trust-navy-dark: #1e3550;
+            
+            /* Corporate Secondary Colors */
+            --warm-coral: #E8A8A8;
+            --executive-purple: #9B8BAE;
+            --accent-gold: #D4AF37;
+            
+            /* Neutral Corporate Palette */
+            --charcoal: #3A4A5C;
+            --professional-gray: #525252;
+            --light-bg: #FAFAFA;
+            --white: #FFFFFF;
+            
+            /* Accent Colors */
+            --success-green: #28A745;
+            --warning-amber: #FFC107;
+            --alert-red: #DC3545;
+            
+            /* Typography */
+            --font-display: 'DM Serif Display', Georgia, serif;
+            --font-body: 'Inter', -apple-system, sans-serif;
+            --font-script: 'Caveat', cursive;
+            
+            /* Shadows */
+            --shadow-sm: 0 2px 8px rgba(45, 74, 107, 0.06);
+            --shadow-md: 0 4px 20px rgba(45, 74, 107, 0.1);
+            --shadow-lg: 0 8px 40px rgba(45, 74, 107, 0.12);
+            --shadow-card: 0 4px 12px rgba(74, 111, 165, 0.1);
+            --shadow-glow: 0 0 60px rgba(123, 182, 138, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--charcoal);
+            line-height: 1.7;
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--corporate-blue);
+            margin-bottom: 16px;
+            display: inline-block;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(45, 74, 107, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--professional-gray);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--corporate-blue);
+        }
+
+        .nav-cta {
+            background: var(--corporate-blue);
+            color: var(--white) !important;
+            padding: 10px 24px;
+            border-radius: 8px;
+            transition: all 0.2s ease !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--corporate-blue-dark) !important;
+            transform: translateY(-1px);
+        }
+
+        .mobile-menu {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .mobile-menu span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--charcoal);
+            margin: 6px 0;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-top: 72px;
+            background: linear-gradient(135deg, rgba(74, 111, 165, 0.04) 0%, var(--white) 40%, rgba(123, 182, 138, 0.04) 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -15%;
+            width: 60%;
+            height: 120%;
+            background: radial-gradient(ellipse, rgba(74, 111, 165, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--white);
+            padding: 8px 16px;
+            border-radius: 100px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 32px;
+            animation: fadeInUp 0.6s ease;
+            border: 1px solid rgba(74, 111, 165, 0.1);
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--professional-green);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .hero-badge span {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--professional-gray);
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 3.75rem);
+            font-weight: 400;
+            line-height: 1.15;
+            color: var(--charcoal);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease 0.1s both;
+        }
+
+        .hero h1 .highlight {
+            color: var(--corporate-blue);
+            position: relative;
+        }
+
+        .hero h1 .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 4px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: var(--accent-gold);
+            z-index: -1;
+            opacity: 0.4;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--professional-gray);
+            margin-bottom: 40px;
+            animation: fadeInUp 0.6s ease 0.2s both;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.6s ease 0.3s both;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--corporate-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--corporate-blue-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--corporate-blue);
+            border: 2px solid var(--corporate-blue);
+        }
+
+        .btn-secondary:hover {
+            background: var(--corporate-blue);
+            color: var(--white);
+        }
+
+        .hero-visual {
+            position: relative;
+            animation: fadeInRight 0.8s ease 0.4s both;
+        }
+
+        .hero-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 48px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--corporate-blue), var(--professional-green), var(--accent-gold));
+        }
+
+        .crew-badge {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .crew-logo-img {
+            width: 90px;
+            height: auto;
+            flex-shrink: 0;
+        }
+
+        .crew-info h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 4px;
+        }
+
+        .crew-info p {
+            font-size: 0.85rem;
+            color: var(--professional-gray);
+        }
+
+        .crew-full {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 32px;
+        }
+
+        .crew-word {
+            background: var(--light-bg);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--charcoal);
+        }
+
+        .crew-word:nth-child(1) { background: rgba(74, 111, 165, 0.12); color: #3a5a8a; }
+        .crew-word:nth-child(2) { background: rgba(123, 182, 138, 0.15); color: #5a8f47; }
+        .crew-word:nth-child(3) { background: rgba(155, 139, 174, 0.15); color: #6b5f8a; }
+        .crew-word:nth-child(4) { background: rgba(212, 175, 55, 0.15); color: #9a8a3d; }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .hero-stat {
+            text-align: center;
+            padding: 16px;
+            background: var(--light-bg);
+            border-radius: 12px;
+        }
+
+        .hero-stat-value {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--corporate-blue);
+            margin-bottom: 4px;
+        }
+
+        .hero-stat-label {
+            font-size: 0.75rem;
+            color: var(--professional-gray);
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .float-1 {
+            top: 15%;
+            right: -3%;
+            width: 100px;
+            height: 100px;
+            background: var(--corporate-blue);
+            border-radius: 50%;
+            opacity: 0.08;
+            animation-delay: 0s;
+        }
+
+        .float-2 {
+            bottom: 25%;
+            left: -2%;
+            width: 70px;
+            height: 70px;
+            background: var(--professional-green);
+            border-radius: 50%;
+            opacity: 0.1;
+            animation-delay: 2s;
+        }
+
+        /* Crisis Stats Section */
+        .crisis {
+            padding: 120px 0;
+            background: var(--white);
+            position: relative;
+        }
+
+        .crisis-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 64px;
+        }
+
+        .crisis-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+
+        .crisis-header p {
+            color: var(--professional-gray);
+            font-size: 1.1rem;
+        }
+
+        .crisis-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .crisis-card {
+            background: var(--white);
+            border: 1px solid rgba(74, 111, 165, 0.1);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .crisis-card:hover {
+            border-color: transparent;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        .crisis-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 20px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+        }
+
+        .crisis-card:nth-child(1) .crisis-icon { background: rgba(220, 53, 69, 0.1); }
+        .crisis-card:nth-child(2) .crisis-icon { background: rgba(255, 193, 7, 0.15); }
+        .crisis-card:nth-child(3) .crisis-icon { background: rgba(155, 139, 174, 0.15); }
+        .crisis-card:nth-child(4) .crisis-icon { background: rgba(123, 182, 138, 0.15); }
+
+        .crisis-value {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+        }
+
+        .crisis-card:nth-child(1) .crisis-value { color: var(--alert-red); }
+        .crisis-card:nth-child(2) .crisis-value { color: #e6a700; }
+        .crisis-card:nth-child(3) .crisis-value { color: var(--executive-purple); }
+        .crisis-card:nth-child(4) .crisis-value { color: var(--professional-green); }
+
+        .crisis-label {
+            font-size: 0.95rem;
+            color: var(--professional-gray);
+            line-height: 1.5;
+        }
+
+        /* CREW Framework Section */
+        .framework {
+            padding: 120px 0;
+            background: linear-gradient(180deg, var(--light-bg) 0%, var(--white) 100%);
+        }
+
+        .framework-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 64px;
+        }
+
+        .framework-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+
+        .framework-pillars {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            margin-bottom: 64px;
+        }
+
+        .pillar {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 36px 24px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pillar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+        }
+
+        .pillar:nth-child(1)::before { background: var(--corporate-blue); }
+        .pillar:nth-child(2)::before { background: var(--professional-green); }
+        .pillar:nth-child(3)::before { background: var(--executive-purple); }
+        .pillar:nth-child(4)::before { background: var(--accent-gold); }
+        .pillar:nth-child(5)::before { background: var(--warm-coral); }
+
+        .pillar:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .pillar-number {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .pillar:nth-child(1) .pillar-number { background: var(--corporate-blue); }
+        .pillar:nth-child(2) .pillar-number { background: var(--professional-green); }
+        .pillar:nth-child(3) .pillar-number { background: var(--executive-purple); }
+        .pillar:nth-child(4) .pillar-number { background: var(--accent-gold); }
+        .pillar:nth-child(5) .pillar-number { background: var(--warm-coral); }
+
+        .pillar h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .pillar:nth-child(1) h3 { color: var(--corporate-blue); }
+        .pillar:nth-child(2) h3 { color: #5a8f47; }
+        .pillar:nth-child(3) h3 { color: #6b5f8a; }
+        .pillar:nth-child(4) h3 { color: #9a8a3d; }
+        .pillar:nth-child(5) h3 { color: #a66b82; }
+
+        .pillar p {
+            font-size: 0.85rem;
+            color: var(--professional-gray);
+            line-height: 1.5;
+        }
+
+        /* Evidence Section */
+        .evidence {
+            background: var(--trust-navy);
+            padding: 80px 0;
+            color: var(--white);
+        }
+
+        .evidence-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+        }
+
+        .evidence-text h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            margin-bottom: 12px;
+        }
+
+        .evidence-text p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+        }
+
+        .evidence-stats {
+            display: flex;
+            gap: 48px;
+        }
+
+        .evidence-stat {
+            text-align: center;
+        }
+
+        .evidence-stat-value {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 4px;
+        }
+
+        .evidence-stat-label {
+            font-size: 0.85rem;
+            opacity: 0.85;
+        }
+
+        /* Programs Section */
+        .programs {
+            padding: 120px 0;
+            background: var(--white);
+        }
+
+        .programs-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 64px;
+        }
+
+        .programs-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .program-card {
+            border: 2px solid rgba(74, 111, 165, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .program-card:hover {
+            border-color: var(--corporate-blue);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .program-card.featured {
+            border-color: var(--corporate-blue);
+            position: relative;
+        }
+
+        .program-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--corporate-blue);
+            color: var(--white);
+            padding: 6px 12px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        .program-header {
+            padding: 32px 28px 24px;
+            background: var(--light-bg);
+        }
+
+        .program-tier {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--corporate-blue);
+            margin-bottom: 8px;
+        }
+
+        .program-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: var(--charcoal);
+        }
+
+        .program-target {
+            font-size: 0.9rem;
+            color: var(--professional-gray);
+        }
+
+        .program-pricing {
+            padding: 24px 28px;
+            border-bottom: 1px solid rgba(74, 111, 165, 0.1);
+        }
+
+        .program-price {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--corporate-blue);
+        }
+
+        .program-price span {
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            color: var(--professional-gray);
+        }
+
+        .program-features {
+            padding: 24px 28px;
+        }
+
+        .program-features ul {
+            list-style: none;
+        }
+
+        .program-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            font-size: 0.9rem;
+            color: var(--charcoal);
+        }
+
+        .program-features li::before {
+            content: '✓';
+            color: var(--professional-green);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .program-cta {
+            padding: 0 28px 32px;
+        }
+
+        .program-cta .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* Technology Section */
+        .technology {
+            padding: 120px 0;
+            background: linear-gradient(180deg, var(--light-bg) 0%, var(--white) 100%);
+        }
+
+        .tech-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .tech-text h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            margin-bottom: 24px;
+            color: var(--charcoal);
+        }
+
+        .tech-text p {
+            color: var(--professional-gray);
+            font-size: 1.05rem;
+            margin-bottom: 32px;
+        }
+
+        .tech-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .tech-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .tech-feature-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--corporate-blue);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .tech-feature h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--charcoal);
+        }
+
+        .tech-feature p {
+            font-size: 0.85rem;
+            color: var(--professional-gray);
+            margin-bottom: 0;
+        }
+
+        .tech-visual {
+            position: relative;
+        }
+
+        .tech-card {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .tech-card-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .tech-card-icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--corporate-blue), var(--trust-navy));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+
+        .tech-card h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--charcoal);
+        }
+
+        .tech-card-subtitle {
+            font-size: 0.85rem;
+            color: var(--professional-gray);
+        }
+
+        .tech-metrics {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .tech-metric {
+            background: var(--light-bg);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .tech-metric-value {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--corporate-blue);
+            margin-bottom: 4px;
+        }
+
+        .tech-metric-label {
+            font-size: 0.8rem;
+            color: var(--professional-gray);
+        }
+
+        /* Impact Section */
+        .impact {
+            padding: 100px 0;
+            background: var(--white);
+        }
+
+        .impact-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 64px;
+        }
+
+        .impact-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .impact-card {
+            text-align: center;
+            padding: 32px 24px;
+            border-radius: 16px;
+            background: var(--light-bg);
+            transition: all 0.3s ease;
+        }
+
+        .impact-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .impact-card h4 {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--professional-gray);
+            margin-bottom: 12px;
+        }
+
+        .impact-value {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--corporate-blue);
+            margin-bottom: 8px;
+        }
+
+        .impact-label {
+            font-size: 0.9rem;
+            color: var(--professional-gray);
+        }
+
+        /* Partners Section */
+        .partners {
+            padding: 80px 0;
+            background: var(--white);
+            border-top: 1px solid rgba(74, 111, 165, 0.08);
+        }
+
+        .partners-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .partners-header h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--professional-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .partners-logos {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 64px;
+            flex-wrap: wrap;
+        }
+
+        .partner-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+
+        .partner-logo:hover {
+            opacity: 1;
+        }
+
+        .partner-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--light-bg);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .partner-name {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--charcoal);
+            text-align: center;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 120px 0;
+            background: linear-gradient(135deg, var(--corporate-blue) 0%, var(--trust-navy) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.03) 0%, transparent 50%);
+            animation: rotate 40s linear infinite;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--corporate-blue);
+        }
+
+        .btn-white:hover {
+            background: var(--light-bg);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--corporate-blue);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            color: var(--white);
+            padding: 64px 0 32px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .logo {
+            margin-bottom: 16px;
+        }
+
+        .footer-logo-img {
+            height: 36px;
+            width: auto;
+            filter: brightness(0) invert(1);
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: background 0.2s ease;
+            font-size: 0.9rem;
+        }
+
+        .footer-social a:hover {
+            background: var(--corporate-blue);
+        }
+
+        .footer-links h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+        }
+
+        .footer-location {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .hero-visual {
+                order: -1;
+            }
+
+            .crisis-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .framework-pillars {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            .tech-content {
+                grid-template-columns: 1fr;
+            }
+
+            .evidence-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .impact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero {
+                padding-top: 100px;
+                min-height: auto;
+                padding-bottom: 80px;
+            }
+
+            .crisis-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .framework-pillars {
+                grid-template-columns: 1fr;
+            }
+
+            .evidence-stats {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .tech-features {
+                grid-template-columns: 1fr;
+            }
+
+            .impact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .partners-logos {
+                gap: 32px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="https://www.mysafespaces.org" class="logo">
+                    <img src="https://static.wixstatic.com/media/56ddd9_33b6f28e550c4d47b5769babe26a08d2~mv2.png" alt="My Safe Spaces Logo" class="logo-img">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#framework">CREW Framework</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#technology">Technology</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#contact" class="nav-cta">Get Started</a></li>
+                </ul>
+                <button class="mobile-menu" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="floating-element float-1"></div>
+        <div class="floating-element float-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        <span>India's Premier Corporate Wellness Certification</span>
+                    </div>
+                    <h1>Building <span class="highlight">Resilient Workplaces</span> Where Every Employee Thrives</h1>
+                    <p class="hero-description">CREW certification empowers managers with evidence-based training, AI-powered tools, and comprehensive frameworks to create psychologically safe environments where employees flourish professionally and personally.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            Schedule Discovery Call
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#programs" class="btn btn-secondary">View Programs</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="crew-badge">
+                            <img src="https://static.wixstatic.com/media/56ddd9_b4728cf60a0b4aa19ab28bb2a336958e~mv2.png" alt="CREW Logo" class="crew-logo-img">
+                            <div class="crew-info">
+                                <h3>Corporate Resilience & Employee Wellness</h3>
+                                <p>Certified by UK CPD Standards Office</p>
+                            </div>
+                        </div>
+                        <div class="crew-full">
+                            <span class="crew-word">🛡️ Certified Managers</span>
+                            <span class="crew-word">🧠 Crisis Response</span>
+                            <span class="crew-word">📋 Written Policies</span>
+                            <span class="crew-word">🏆 Wellbeing Champion</span>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">₹4-6</div>
+                                <div class="hero-stat-label">Return per ₹1 Invested</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">40%</div>
+                                <div class="hero-stat-label">Burnout at Risk</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">25%</div>
+                                <div class="hero-stat-label">Productivity Boost</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crisis Stats Section -->
+    <section class="crisis">
+        <div class="container">
+            <div class="crisis-header">
+                <span class="section-label">The Business Imperative</span>
+                <h2>India's Workplace Mental Health Crisis Demands Action</h2>
+                <p>Behind every statistic is an employee who needs support. CREW certification equips your organization to make a difference.</p>
+            </div>
+            <div class="crisis-grid">
+                <div class="crisis-card">
+                    <div class="crisis-icon">🔥</div>
+                    <div class="crisis-value">40%</div>
+                    <div class="crisis-label">of Indian employees report symptoms of burnout, anxiety, or depression</div>
+                </div>
+                <div class="crisis-card">
+                    <div class="crisis-icon">🚪</div>
+                    <div class="crisis-value">60%</div>
+                    <div class="crisis-label">more likely to leave jobs due to toxic workplace environments</div>
+                </div>
+                <div class="crisis-card">
+                    <div class="crisis-icon">📊</div>
+                    <div class="crisis-value">90%</div>
+                    <div class="crisis-label">of burnout variance attributed to toxic workplace behavior in India</div>
+                </div>
+                <div class="crisis-card">
+                    <div class="crisis-icon">✨</div>
+                    <div class="crisis-value">67%</div>
+                    <div class="crisis-label">report higher job satisfaction with mental health support available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CREW Framework Section -->
+    <section class="framework" id="framework">
+        <div class="container">
+            <div class="framework-header">
+                <span class="section-label">The Framework</span>
+                <h2>Five Core Requirements for CREW Certification</h2>
+                <p>CREW certification builds the foundation for employee wellbeing through evidence-based, manager-focused training and systematic organizational change.</p>
+            </div>
+            <div class="framework-pillars">
+                <div class="pillar">
+                    <div class="pillar-number">1</div>
+                    <h3>Manager Gatekeeper Certification</h3>
+                    <p>4-hour CPD-accredited training for 100% of people managers in crisis recognition and response.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">2</div>
+                    <h3>Quarterly Leadership Labs</h3>
+                    <p>2-hour sessions quarterly covering psychological safety, burnout prevention, and difficult conversations.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">3</div>
+                    <h3>Written Policies</h3>
+                    <p>Psychological Safety Policy, Grievance Redressal Mechanism, and Anti-Harassment protocols.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">4</div>
+                    <h3>Critical Incident Response</h3>
+                    <p>5-member trained team with clear protocols and annual simulation exercises.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">5</div>
+                    <h3>Wellbeing Champion</h3>
+                    <p>Designated staff member managing program compliance and certification standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evidence Banner -->
+    <section class="evidence">
+        <div class="container">
+            <div class="evidence-content">
+                <div class="evidence-text">
+                    <h3>Research-Backed Results</h3>
+                    <p>Meta-analysis of 16 randomized controlled trials (Wang et al., 2025) | WHO 2022</p>
+                </div>
+                <div class="evidence-stats">
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-value">0.72</div>
+                        <div class="evidence-stat-label">Knowledge Improvement</div>
+                    </div>
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-value">0.73</div>
+                        <div class="evidence-stat-label">Confidence Improvement</div>
+                    </div>
+                    <div class="evidence-stat">
+                        <div class="evidence-stat-value">$4-5</div>
+                        <div class="evidence-stat-label">ROI per $1 (WHO)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="programs-header">
+                <span class="section-label">Certification Programs</span>
+                <h2>Choose Your Path to CREW Certification</h2>
+                <p>Flexible programs designed to meet your organization's needs and budget, from essential training to comprehensive transformation.</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-tier">Tier 1</div>
+                        <div class="program-name">CREW Essentials</div>
+                        <div class="program-target">SMEs & Startups • Foundation Level</div>
+                    </div>
+                    <div class="program-pricing">
+                        <div class="program-price">Contact Us <span>for pricing</span></div>
+                    </div>
+                    <div class="program-features">
+                        <ul>
+                            <li>Manager Gatekeeper Certification (4 hrs)</li>
+                            <li>100% people managers certified</li>
+                            <li>Quarterly Leadership Labs</li>
+                            <li>Written policies template</li>
+                            <li>Crisis response protocols</li>
+                            <li>Wellbeing Champion training</li>
+                            <li>Annual certification audit</li>
+                        </ul>
+                    </div>
+                    <div class="program-cta">
+                        <a href="#contact" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="program-card featured">
+                    <div class="program-header">
+                        <div class="program-tier">Tier 2</div>
+                        <div class="program-name">CREW Premium</div>
+                        <div class="program-target">Mid-size Corporates • Comprehensive</div>
+                    </div>
+                    <div class="program-pricing">
+                        <div class="program-price">Contact Us <span>for custom pricing</span></div>
+                    </div>
+                    <div class="program-features">
+                        <ul>
+                            <li>Everything in Tier 1, plus:</li>
+                            <li>IntelliCare AI 24/7 employee support</li>
+                            <li>PULSE wellness assessments</li>
+                            <li>Anonymous reporting system</li>
+                            <li>Monthly employee workshops</li>
+                            <li>Executive dashboard & analytics</li>
+                            <li>Dedicated account manager</li>
+                        </ul>
+                    </div>
+                    <div class="program-cta">
+                        <a href="#contact" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-tier">Enterprise</div>
+                        <div class="program-name">CREW Enterprise</div>
+                        <div class="program-target">Large Organizations • Full Suite</div>
+                    </div>
+                    <div class="program-pricing">
+                        <div class="program-price">Contact Us <span>for enterprise pricing</span></div>
+                    </div>
+                    <div class="program-features">
+                        <ul>
+                            <li>Everything in Premium, plus:</li>
+                            <li>Unlimited counseling sessions</li>
+                            <li>Custom integration with HRIS</li>
+                            <li>Multi-location deployment</li>
+                            <li>Predictive analytics & alerts</li>
+                            <li>Executive wellness coaching</li>
+                            <li>White-labeled platform option</li>
+                        </ul>
+                    </div>
+                    <div class="program-cta">
+                        <a href="#contact" class="btn btn-secondary">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="tech-content">
+                <div class="tech-text">
+                    <span class="section-label">AI-Powered Platform</span>
+                    <h2>Technology That Extends Care Beyond Human Capacity</h2>
+                    <p>CREW certification includes access to our proprietary AI tools, designed specifically for the Indian corporate context with complete confidentiality and HIPAA-equivalent privacy standards.</p>
+                    <div class="tech-features">
+                        <div class="tech-feature">
+                            <div class="tech-feature-icon">🤖</div>
+                            <div>
+                                <h4>IntelliCare AI</h4>
+                                <p>24/7 AI mental health assistant with crisis detection</p>
+                            </div>
+                        </div>
+                        <div class="tech-feature">
+                            <div class="tech-feature-icon">📊</div>
+                            <div>
+                                <h4>PULSE Assessments</h4>
+                                <p>Regular wellness check-ins with trend analysis</p>
+                            </div>
+                        </div>
+                        <div class="tech-feature">
+                            <div class="tech-feature-icon">🔒</div>
+                            <div>
+                                <h4>Anonymous Reporting</h4>
+                                <p>Safe channels for workplace concerns</p>
+                            </div>
+                        </div>
+                        <div class="tech-feature">
+                            <div class="tech-feature-icon">📈</div>
+                            <div>
+                                <h4>Executive Dashboard</h4>
+                                <p>Aggregated insights without individual data</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-visual">
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <div class="tech-card-icon">⚡</div>
+                            <div>
+                                <h4>Real-time Wellness Dashboard</h4>
+                                <div class="tech-card-subtitle">Organizational health at a glance</div>
+                            </div>
+                        </div>
+                        <div class="tech-metrics">
+                            <div class="tech-metric">
+                                <div class="tech-metric-value">24/7</div>
+                                <div class="tech-metric-label">AI Availability</div>
+                            </div>
+                            <div class="tech-metric">
+                                <div class="tech-metric-value">E2E</div>
+                                <div class="tech-metric-label">Encryption</div>
+                            </div>
+                            <div class="tech-metric">
+                                <div class="tech-metric-value">Real-time</div>
+                                <div class="tech-metric-label">Crisis Alerts</div>
+                            </div>
+                            <div class="tech-metric">
+                                <div class="tech-metric-value">Zero</div>
+                                <div class="tech-metric-label">Employer Data Access</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <div class="impact-header">
+                <span class="section-label">Measurable Results</span>
+                <h2>The ROI of Employee Wellbeing</h2>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <h4>For Employees</h4>
+                    <div class="impact-value">25%</div>
+                    <div class="impact-label">Productivity improvement with support access</div>
+                </div>
+                <div class="impact-card">
+                    <h4>For Managers</h4>
+                    <div class="impact-value">0.73</div>
+                    <div class="impact-label">Confidence improvement effect size</div>
+                </div>
+                <div class="impact-card">
+                    <h4>For Organization</h4>
+                    <div class="impact-value">30%</div>
+                    <div class="impact-label">Reduction in stress-related absenteeism</div>
+                </div>
+                <div class="impact-card">
+                    <h4>For Leadership</h4>
+                    <div class="impact-value">₹4-6</div>
+                    <div class="impact-label">Return for every ₹1 invested</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="partners-header">
+                <h3>Trusted Partnership Network</h3>
+            </div>
+            <div class="partners-logos">
+                <div class="partner-logo">
+                    <div class="partner-icon">🏛️</div>
+                    <div class="partner-name">My Safe Spaces<br>Operational Excellence</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-icon">💚</div>
+                    <div class="partner-name">Safe Spaces<br>Foundation</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-icon">🎓</div>
+                    <div class="partner-name">Mindful Dignity Lab<br>University of Michigan</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-icon">📜</div>
+                    <div class="partner-name">CPD Standards<br>Office (UK)</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-icon">🤝</div>
+                    <div class="partner-name">The Well-Being<br>Trust</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Transform Your Workplace Today</h2>
+                <p>Join India's leading organizations in creating psychologically safe environments where every employee has the opportunity to thrive.</p>
+                <div class="cta-buttons">
+                    <a href="mailto:crew@mysafespaces.org" class="btn btn-white">
+                        Schedule Discovery Call
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#" class="btn btn-outline">Download Brochure</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="https://www.mysafespaces.org" class="logo footer-logo">
+                        <img src="https://static.wixstatic.com/media/56ddd9_33b6f28e550c4d47b5769babe26a08d2~mv2.png" alt="My Safe Spaces Logo" class="footer-logo-img">
+                    </a>
+                    <p>Empowering human potential through accessible, intelligent, and compassionate mental wellness solutions for the modern workplace.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Verticals</h4>
+                    <ul>
+                        <li><a href="#">My Safe Schools</a></li>
+                        <li><a href="#">My Safe Workspaces</a></li>
+                        <li><a href="#">My Safe Sessions</a></li>
+                        <li><a href="#">My Safe Spaces B2C</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">CREW Framework</a></li>
+                        <li><a href="#">Research & Evidence</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:crew@mysafespaces.org">crew@mysafespaces.org</a></li>
+                        <li><a href="tel:+918062689525">+91 80626 89525</a></li>
+                        <li><a href="#">www.mysafespaces.org/crew</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 My Safe Spaces (NxtGen Technologies LLC). All rights reserved.</p>
+                <div class="footer-location">
+                    <span>📍</span>
+                    <span>San Diego, California, USA</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.crisis-card, .pillar, .program-card, .tech-feature, .impact-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
